@@ -30,7 +30,7 @@ flashcards.json / flashcard_review.html
 
 ## フラッシュカードの統合(英語学習ハブ)
 
-`build_flashcard_exports.py` は、[英語学習ハブ](https://github.com/)(統合フラッシュカードストア)への
+`build_flashcard_exports.py` は、[英語学習ハブ](https://github.com/Kosa-E-Mon/english-flashcard-hub)(統合フラッシュカードストア)への
 自動同期に対応しています。ハブのフォルダを次のどちらかで指定してください:
 
 - 環境変数 `FLASHCARD_HUB_DIR`
