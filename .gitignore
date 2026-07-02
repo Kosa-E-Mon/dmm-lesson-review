@@ -1,0 +1,43 @@
+# 秘密情報
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 個人のレッスンデータと生成物(公開しない)
+*.mp3
+*.mp4
+*.wav
+*.png
+*.vrew
+lesson_transcript.md
+lesson_transcript_segments.json
+transcript_dump.txt
+review_video_content.json
+review_video_script.md
+review_video_timeline.csv
+flashcards.csv
+flashcards.json
+flashcard_review.html
+sample_analysis.md
+
+# 環境ごとの設定
+hub_location.txt
+
+# ランタイム・依存・ビルド作業フォルダ
+.agents/
+_edge_tts_deps/
+_models/
+_pydeps/
+_review_build/
+_section_rebuild/
+edge_tts_runtime/
+transcribe_runtime/
+tts_runtime_fresh/
+tts_runtime_fresh2/
+input/
+output/
